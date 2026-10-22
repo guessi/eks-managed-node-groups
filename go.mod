@@ -1,8 +1,8 @@
 module github.com/guessi/eks-managed-node-groups
 
-go 1.26.0
+go 1.27.0
 
-toolchain go1.26.8
+toolchain go1.27.3
 
 require (
 	charm.land/huh/v2 v2.0.3
