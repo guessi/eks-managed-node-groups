@@ -1,5 +1,10 @@
 <!-- markdownlint-disable -->
 
+# v1.10.0 / 2026-12-07
+ 
+* Built with go1.27.4
+* Bump dependencies
+
 # v1.9.0 / 2026-10-22
 
 * Built with go1.27.3
